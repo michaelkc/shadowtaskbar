@@ -18,7 +18,7 @@ metadata:
     - url: https://github.com/michaelkc/shadowtaskbar/releases
       title: Releases
       icon: github
-      type: release
+      type: releases
     - url: https://github.com/michaelkc/shadowtaskbar/actions/workflows/CI.yml
       title: "CI: build and release"
       icon: github
@@ -26,11 +26,11 @@ metadata:
     - url: https://github.com/michaelkc/shadowtaskbar/blob/main/README.md
       title: README
       icon: docs
-      type: docs
+      type: documentation
     - url: https://github.com/michaelkc/shadowtaskbar/blob/main/HANDOFF.md
       title: Implementation history and build notes
       icon: docs
-      type: docs
+      type: documentation
 spec:
   type: desktop-app
   lifecycle: production
