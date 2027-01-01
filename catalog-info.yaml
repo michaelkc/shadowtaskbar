@@ -1,0 +1,37 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: shadowtaskbar
+  title: ShadowTaskbar
+  description: >-
+    Small Windows app that reserves a black strip along the bottom edge of the
+    primary monitor, so open windows stay clear of an auto-hidden taskbar. For
+    people with OLED screens who want to avoid burn-in.
+  tags:
+    - rust
+    - win32
+    - windows
+    - publish-github-release
+  annotations:
+    github.com/project-slug: michaelkc/shadowtaskbar
+  links:
+    - url: https://github.com/michaelkc/shadowtaskbar/releases
+      title: Releases
+      icon: github
+      type: release
+    - url: https://github.com/michaelkc/shadowtaskbar/actions/workflows/CI.yml
+      title: "CI: build and release"
+      icon: github
+      type: ci
+    - url: https://github.com/michaelkc/shadowtaskbar/blob/main/README.md
+      title: README
+      icon: docs
+      type: docs
+    - url: https://github.com/michaelkc/shadowtaskbar/blob/main/HANDOFF.md
+      title: Implementation history and build notes
+      icon: docs
+      type: docs
+spec:
+  type: desktop-app
+  lifecycle: production
+  owner: user:default/michaelkc
